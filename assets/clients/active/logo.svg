@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <!-- Shield icon -->
+  <g transform="translate(8, 8)">
+    <path d="M35 4 L60 16 L60 44 C60 60, 48 72, 35 78 C22 72, 10 60, 10 44 L10 16 Z" fill="none" stroke="#2C3E50" stroke-width="3"/>
+    <!-- Spearhead arrow inside shield -->
+    <path d="M35 14 L42 34 L38 32 L38 62 L32 62 L32 32 L28 34 Z" fill="#C67B30"/>
+  </g>
+
+  <!-- Company Name -->
+  <text x="80" y="30" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#2C3E50" letter-spacing="2">SPEARHEAD</text>
+  <text x="80" y="54" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14" fill="#C67B30" letter-spacing="3">MECHANICAL LLC</text>
+  <text x="80" y="76" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="9" fill="#2C3E50" letter-spacing="3">PLUMBING &#x2022; HVAC &#x2022; REMODELING &#x2022; 24/7</text>
+</svg>
